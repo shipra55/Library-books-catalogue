@@ -1,0 +1,21 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 20px;
+}
+.book {
+    display: inline-block;
+    border: 1px solid #ddd;
+    padding: 10px;
+    margin: 10px;
+    width: 200px;
+}
+.book img {
+    width: 100%;
+    height: auto;
+}
+#book-details img {
+    width: 200px;
+    display: block;
+    margin: 10px auto;
+}
